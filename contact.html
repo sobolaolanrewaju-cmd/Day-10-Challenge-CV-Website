@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+            <a href="index.html">
+            <img src="images/lanre_sobola_logo.png" alt="personal logo image" width="50" height="50">
+            </a>
+        
+        <nav>
+            <a href="index.html">About</a>|
+            <a href="education.html">Education</a>|
+            <a href="contact.html">Contact</a>|
+        </nav>    
+        </header>
+        <main>
+        <h1>Get In Touch</h1>
+        <form action="/submit" method="post">
+        <fieldset>
+            <legend>Contact Details</legend>
+                 <label for="name">Name:</label>
+                 <!--field must be filled-->
+                 <input type="text" id="name" name="name" required placeholder="John Doe">
+                     
+                 <label for="email">Email:</label>
+                 <!--field must be filled-->
+                 <input type="email" id="email" name="email" required placeholder="jd@mail.com">
+                <br>
+                 <label for="mobile-number">Mobile Number</label>
+                <!--field must be filled-->
+                <input type="number" id="mobile-number" name="mobile-number" required placeholder="+2348010000000">
+                <br>
+                 <h2>Status</h2>
+               <label>
+                <input type="radio" name="Status" value="Employer">Employer
+               </label>
+               <label>
+                <input type="radio" name="Status" value="HR Consultant">HR Consultant
+               </label>
+        </fieldset>
+        </form>
+        <fieldset>
+                <legend>Message</legend>
+                <label for="message">Your Message</label>
+                <br>
+                <textarea id="message" name="message" rows="10" cols="50" placeholder="Type your message here"></textarea>
+                <br>
+                <button type="Submit">Send Message</button>
+        </fieldset>
+       </main>
+       <footer>Copyright Olanrewaju Sobola  2026</footer>
+</body>
+</html>
